@@ -1,0 +1,5 @@
+torch
+fastapi
+uvicorn
+python-multipart
+httpx

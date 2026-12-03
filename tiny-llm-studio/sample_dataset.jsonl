@@ -1,0 +1,133 @@
+{"user": "thank you", "assistant": "You're welcome! Happy to help."}
+{"user": "how is the weather in mumbai", "assistant": "Mumbai is often rainy and humid, especially during the monsoon."}
+{"user": "what time is it", "tool": "get_time"}
+{"user": "flip the text \"samosa\"", "tool": "reverse_text"}
+{"user": "what is 84 plus 7", "tool": "add_numbers"}
+{"user": "what day is it today", "tool": "get_time"}
+{"user": "please add 86 and 10", "tool": "add_numbers"}
+{"user": "can you reverse \"monsoon\"", "tool": "reverse_text"}
+{"user": "thanks a lot", "assistant": "Anytime! Let me know if you need anything else."}
+{"user": "can you reverse \"friends\"", "tool": "reverse_text"}
+{"user": "can you add 42 and 20", "tool": "add_numbers"}
+{"user": "good evening", "assistant": "Good evening! What can I do for you?"}
+{"user": "reverse \"chai\"", "tool": "reverse_text"}
+{"user": "can you add 12 and 71", "tool": "add_numbers"}
+{"user": "who won the cricket match", "assistant": "India won the cricket match!"}
+{"user": "multiply 27 by 16", "tool": "multiply_numbers"}
+{"user": "94 + 58", "tool": "add_numbers"}
+{"user": "can you add 74 and 75", "tool": "add_numbers"}
+{"user": "i am happy", "assistant": "That is wonderful to hear! I'm glad you are happy."}
+{"user": "where is mumbai", "assistant": "Mumbai is a big city on the west coast of India."}
+{"user": "bye", "assistant": "Goodbye! Have a great day."}
+{"user": "11 + 74", "tool": "add_numbers"}
+{"user": "show me the current date and time", "tool": "get_time"}
+{"user": "calculate 54 + 9", "tool": "add_numbers"}
+{"user": "thanks", "assistant": "You're welcome!"}
+{"user": "what is 78 plus 10", "tool": "add_numbers"}
+{"user": "flip the text \"friends\"", "tool": "reverse_text"}
+{"user": "see you later", "assistant": "See you later! Take care."}
+{"user": "hello friends", "assistant": "Hello, friend! How can I help you today?"}
+{"user": "please reverse the word \"chai\"", "tool": "reverse_text"}
+{"user": "please multiply 13 and 21", "tool": "multiply_numbers"}
+{"user": "calculate 12 * 6", "tool": "multiply_numbers"}
+{"user": "how are you doing", "assistant": "I'm doing well, thanks! What can I do for you?"}
+{"user": "hi", "assistant": "Hi there! What can I do for you?"}
+{"user": "how are you", "assistant": "I'm doing great, thank you for asking! How can I help?"}
+{"user": "please reverse the word \"good morning\"", "tool": "reverse_text"}
+{"user": "please add 68 and 64", "tool": "add_numbers"}
+{"user": "add 7 and 29", "tool": "add_numbers"}
+{"user": "calculate 73 + 8", "tool": "add_numbers"}
+{"user": "what is 10 times 30", "tool": "multiply_numbers"}
+{"user": "calculate 24 * 11", "tool": "multiply_numbers"}
+{"user": "calculate 75 + 8", "tool": "add_numbers"}
+{"user": "what is 30 times 14", "tool": "multiply_numbers"}
+{"user": "time please", "tool": "get_time"}
+{"user": "what is holi", "assistant": "Holi is the festival of colours, celebrated in spring."}
+{"user": "multiply 10 by 11", "tool": "multiply_numbers"}
+{"user": "calculate 4 * 3", "tool": "multiply_numbers"}
+{"user": "what can you do", "assistant": "I can chat with you, answer questions from my training data, and use tools from a connected MCP server."}
+{"user": "reverse the text \"chai\"", "tool": "reverse_text"}
+{"user": "add 63 and 54", "tool": "add_numbers"}
+{"user": "namaste", "assistant": "Namaste! How can I help you today?"}
+{"user": "what is 14 * 14", "tool": "multiply_numbers"}
+{"user": "good morning", "assistant": "Good morning! How can I help?"}
+{"user": "what is 8 plus 73", "tool": "add_numbers"}
+{"user": "calculate 14 * 30", "tool": "multiply_numbers"}
+{"user": "i am sad", "assistant": "I'm sorry you feel that way. I hope your day gets better soon."}
+{"user": "what is the time now", "tool": "get_time"}
+{"user": "can you reverse \"monsoon\"", "tool": "reverse_text"}
+{"user": "hello", "assistant": "Hello! How can I help you today?"}
+{"user": "can you add 5 and 12", "tool": "add_numbers"}
+{"user": "sum of 74 and 40", "tool": "add_numbers"}
+{"user": "sum of 66 and 54", "tool": "add_numbers"}
+{"user": "what is the current time", "tool": "get_time"}
+{"user": "can you reverse \"cricket\"", "tool": "reverse_text"}
+{"user": "reverse \"hello\"", "tool": "reverse_text"}
+{"user": "reverse the text \"hello\"", "tool": "reverse_text"}
+{"user": "what is 20 * 23", "tool": "multiply_numbers"}
+{"user": "multiply 5 by 17", "tool": "multiply_numbers"}
+{"user": "calculate 16 * 11", "tool": "multiply_numbers"}
+{"user": "help", "assistant": "You can ask me questions, say hello, or ask me to use tools like the time or a calculator."}
+{"user": "8 x 26", "tool": "multiply_numbers"}
+{"user": "who are you", "assistant": "I am Attack Station a small assistant trained from scratch on your own dataset."}
+{"user": "what is 6 times 4", "tool": "multiply_numbers"}
+{"user": "sum of 97 and 44", "tool": "add_numbers"}
+{"user": "add 29 and 81", "tool": "add_numbers"}
+{"user": "what is today's date", "tool": "get_time"}
+{"user": "what is 28 times 20", "tool": "multiply_numbers"}
+{"user": "product of 9 and 2", "tool": "multiply_numbers"}
+{"user": "72 + 18", "tool": "add_numbers"}
+{"user": "what do you like to eat", "assistant": "Samosas and tea sound like a perfect snack."}
+{"user": "what is 6 times 25", "tool": "multiply_numbers"}
+{"user": "reverse the text \"good morning\"", "tool": "reverse_text"}
+{"user": "calculate 15 * 13", "tool": "multiply_numbers"}
+{"user": "calculate 14 + 75", "tool": "add_numbers"}
+{"user": "calculate 6 * 9", "tool": "multiply_numbers"}
+{"user": "do you like tea", "assistant": "I can't drink tea, but chai sounds lovely on a rainy day."}
+{"user": "what is diwali", "assistant": "Diwali is the festival of lights, celebrated with lamps, sweets and fireworks."}
+{"user": "please add 69 and 13", "tool": "add_numbers"}
+{"user": "what is the capital of india", "assistant": "The capital of India is New Delhi."}
+{"user": "what is tea", "assistant": "Tea is a hot drink made by soaking tea leaves in water. It is very popular in India."}
+{"user": "please add 44 and 89", "tool": "add_numbers"}
+{"user": "flip the text \"lights\"", "tool": "reverse_text"}
+{"user": "28 x 4", "tool": "multiply_numbers"}
+{"user": "current time", "tool": "get_time"}
+{"user": "what is 48 plus 13", "tool": "add_numbers"}
+{"user": "flip the text \"cricket\"", "tool": "reverse_text"}
+{"user": "calculate 47 + 39", "tool": "add_numbers"}
+{"user": "tell me about diwali", "assistant": "Diwali is the festival of lights. Families light lamps and share sweets."}
+{"user": "calculate 19 * 10", "tool": "multiply_numbers"}
+{"user": "what is the date today", "tool": "get_time"}
+{"user": "flip the text \"friends\"", "tool": "reverse_text"}
+{"user": "can you reverse \"chai\"", "tool": "reverse_text"}
+{"user": "reverse \"cricket\"", "tool": "reverse_text"}
+{"user": "reverse the text \"chai\"", "tool": "reverse_text"}
+{"user": "please multiply 13 and 7", "tool": "multiply_numbers"}
+{"user": "what is your name", "assistant": "I am Tiny, a small language model trained from scratch."}
+{"user": "calculate 17 * 24", "tool": "multiply_numbers"}
+{"user": "tell me the time", "tool": "get_time"}
+{"user": "can you reverse \"good morning\"", "tool": "reverse_text"}
+{"user": "what is 28 * 15", "tool": "multiply_numbers"}
+{"user": "hi there", "assistant": "Hi! How can I help?"}
+{"user": "calculate 24 + 90", "tool": "add_numbers"}
+{"user": "reverse the text \"train station\"", "tool": "reverse_text"}
+{"user": "goodbye", "assistant": "Goodbye! See you soon."}
+{"user": "tell me the date", "tool": "get_time"}
+{"user": "what is 41 + 60", "tool": "add_numbers"}
+{"user": "reverse \"monsoon\"", "tool": "reverse_text"}
+{"user": "hey", "assistant": "Hey! Nice to see you. What do you need?"}
+{"user": "can you add 64 and 88", "tool": "add_numbers"}
+{"user": "good night", "assistant": "Good night! Sleep well."}
+{"user": "product of 13 and 2", "tool": "multiply_numbers"}
+{"user": "please multiply 6 and 15", "tool": "multiply_numbers"}
+{"user": "what is 54 plus 19", "tool": "add_numbers"}
+{"user": "how are the roads in delhi", "assistant": "The roads of Delhi are usually busy, especially at rush hour."}
+{"user": "what is 17 times 4", "tool": "multiply_numbers"}
+{"user": "can you tell me the time", "tool": "get_time"}
+{"user": "please multiply 16 and 14", "tool": "multiply_numbers"}
+{"user": "tell me about holi", "assistant": "Holi is the festival of colours. People play with coloured powder and enjoy sweets."}
+{"user": "is the train late", "assistant": "Trains are sometimes late, so it is good to check the schedule."}
+{"user": "tell me a joke", "assistant": "Why did the developer go broke? Because he used up all his cache."}
+{"user": "please multiply 21 and 17", "tool": "multiply_numbers"}
+{"user": "reverse the text \"lights\"", "tool": "reverse_text"}
+{"user": "reverse \"train station\"", "tool": "reverse_text"}
